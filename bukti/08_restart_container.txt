@@ -1,0 +1,4 @@
+CONTAINER ID   IMAGE                  COMMAND                  CREATED          STATUS                    PORTS                                         NAMES
+589aecb162e6   portal-kantor-portal   "docker-entrypoint.s…"   45 minutes ago   Up 17 seconds (healthy)   0.0.0.0:5000->5000/tcp, [::]:5000->5000/tcp   portal-kantor-portal-1
+f181cfb471a6   nextcloud:stable       "/entrypoint.sh apac…"   45 minutes ago   Up 12 seconds             0.0.0.0:8086->80/tcp, [::]:8086->80/tcp       portal-kantor-nextcloud-1
+6e5e29b4615e   mariadb:10.11          "docker-entrypoint.s…"   49 minutes ago   Up 49 minutes (healthy)   3306/tcp                                      portal-kantor-db-1

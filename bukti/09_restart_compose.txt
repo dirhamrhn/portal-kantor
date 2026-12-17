@@ -1,0 +1,19 @@
+  - admin: admin
+  - magang: magang
+  - staf_hr: staf_hr
+  - staf_keuangan: staf_keuangan
+total 34620
+drwxr-xr-x 8 www-data www-data     4096 Dec 17 16:58 .
+drwxr-xr-x 4 www-data www-data     4096 Dec 17 17:12 ..
+drwxr-xr-x 2 www-data www-data     4096 Dec 17 16:55 Documents
+drwxr-xr-x 2 www-data www-data     4096 Dec 17 17:26 HR
+drwxr-xr-x 2 www-data www-data     4096 Dec 17 17:28 Keuangan
+-rw-r--r-- 1 www-data www-data 30411081 Dec 17 16:55 Nextcloud Manual.pdf
+-rw-r--r-- 1 www-data www-data  3963036 Dec 17 16:55 Nextcloud intro.mp4
+-rw-r--r-- 1 www-data www-data    50598 Dec 17 16:55 Nextcloud.png
+drwxr-xr-x 2 www-data www-data     4096 Dec 17 16:55 Photos
+-rw-r--r-- 1 www-data www-data      197 Dec 17 16:55 Readme.md
+-rw-r--r-- 1 www-data www-data   976625 Dec 17 16:56 Reasons to use Nextcloud.pdf
+drwxr-xr-x 2 www-data www-data     4096 Dec 17 17:28 SOP HR
+drwxr-xr-x 2 www-data www-data     4096 Dec 17 16:55 Templates
+-rw-r--r-- 1 www-data www-data     3168 Dec 17 16:56 Templates credits.md
