@@ -16,3 +16,10 @@ Proyek: **Sistem Intranet Terpadu PT Maju Bersama (Paket B — Kelompok 2)**
 
 ## 3. Bukti Konfigurasi
 - Output status jaringan dan port tersimpan di `bukti/00_infrastruktur_jaringan.txt`.
+
+## 4. Diagram Jaringan
+
+- Klien WFH (Tailscale) -> tailscale0 -> VM Server (IP Statis)
+- Port 5000 -> portal-kantor (Node.js)
+- Port 8086 -> nextcloud:stable
+- Docker Net internal (Port 3306) -> mariadb:10.11 -> Named Volumes
