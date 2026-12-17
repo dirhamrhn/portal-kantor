@@ -20,7 +20,7 @@ services:
     image: nextcloud:stable
     restart: unless-stopped
     ports:
-      - "8086:80"
+      - "100.83.18.45:8086:80"
     depends_on:
       db:
         condition: service_healthy
@@ -39,7 +39,7 @@ services:
     build: .
     restart: unless-stopped
     ports:
-      - "5000:5000"
+      - "100.83.18.45:5000:5000"
     env_file:
       - .env
     depends_on:
