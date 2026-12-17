@@ -1,0 +1,26 @@
+=== BUKTI RESTORE DI INSTALASI UJI ===
+total 1,4G
+-rw-r--r-- 1 root root 978M Des 17 17:58 nextcloud_data.tar
+-rw-r--r-- 1 root root 450M Des 17 17:58 nextcloud_data.tar.gz
+-rw-rw-r-- 1 agis agis 1,3M Des 17 17:47 nextcloud_db.sql
+--- Daftar Akun ---
+  - admin: admin
+  - magang: magang
+  - staf_hr: staf_hr
+  - staf_keuangan: staf_keuangan
+--- Daftar Folder Admin ---
+total 34620
+drwxr-xr-x 8 www-data www-data     4096 Dec 17 18:02 .
+drwxr-xr-x 4 www-data www-data     4096 Dec 17 18:02 ..
+drwxr-xr-x 2 www-data www-data     4096 Dec 17 18:02 Documents
+drwxr-xr-x 2 www-data www-data     4096 Dec 17 18:02 HR
+drwxr-xr-x 2 www-data www-data     4096 Dec 17 18:02 Keuangan
+-rw-r--r-- 1 www-data www-data 30411081 Dec 17 16:55 Nextcloud Manual.pdf
+-rw-r--r-- 1 www-data www-data  3963036 Dec 17 16:55 Nextcloud intro.mp4
+-rw-r--r-- 1 www-data www-data    50598 Dec 17 16:55 Nextcloud.png
+drwxr-xr-x 2 www-data www-data     4096 Dec 17 18:02 Photos
+-rw-r--r-- 1 www-data www-data      197 Dec 17 16:55 Readme.md
+-rw-r--r-- 1 www-data www-data   976625 Dec 17 16:56 Reasons to use Nextcloud.pdf
+drwxr-xr-x 2 www-data www-data     4096 Dec 17 18:02 SOP HR
+drwxr-xr-x 2 www-data www-data     4096 Dec 17 18:02 Templates
+-rw-r--r-- 1 www-data www-data     3168 Dec 17 16:56 Templates credits.md

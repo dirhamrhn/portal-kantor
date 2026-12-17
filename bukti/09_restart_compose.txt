@@ -1,3 +1,24 @@
+agis@drhm:~$ cd /home/agis/klp2/portal-kantor
+docker compose down
+docker compose up -d
+sleep 15
+docker compose ps
+docker exec -u www-data portal-kantor-nextcloud-1 php occ user:list
+docker exec -u www-data portal-kantor-nextcloud-1 ls -la /var/www/html/data/admin/files/
+[+] down 4/4
+ ✔ Container portal-kantor-portal-1    Removed                                                                                11.7s
+ ✔ Container portal-kantor-nextcloud-1 Removed                                                                                 5.2s
+ ✔ Container portal-kantor-db-1        Removed                                                                                 4.2s
+ ✔ Network portal-kantor_default       Removed                                                                                 0.3s
+[+] up 4/4
+ ✔ Network portal-kantor_default       Created                                                                                 1.0s
+ ✔ Container portal-kantor-db-1        Healthy                                                                                19.4s
+ ✔ Container portal-kantor-nextcloud-1 Started                                                                                20.8s
+ ✔ Container portal-kantor-portal-1    Started                                                                                23.1s
+NAME                        IMAGE                  COMMAND                  SERVICE     CREATED          STATUS                    PORTS
+portal-kantor-db-1          mariadb:10.11          "docker-entrypoint.s…"   db          41 seconds ago   Up 38 seconds (healthy)   3306/tcp
+portal-kantor-nextcloud-1   nextcloud:stable       "/entrypoint.sh apac…"   nextcloud   40 seconds ago   Up 20 seconds             0.0.0.0:8086->80/tcp, [::]:8086->80/tcp
+portal-kantor-portal-1      portal-kantor-portal   "docker-entrypoint.s…"   portal      39 seconds ago   Up 18 seconds (healthy)   0.0.0.0:5000->5000/tcp, [::]:5000->5000/tcp
   - admin: admin
   - magang: magang
   - staf_hr: staf_hr
