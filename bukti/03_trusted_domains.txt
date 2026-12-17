@@ -1,0 +1,5 @@
+=== TRUSTED DOMAINS NEXTCLOUD ===
+localhost
+portal-kantor.tail67b663.ts.net
+localhost
+127.0.0.1
