@@ -1,0 +1,2 @@
+=== STATUS UFW ===
+Jalankan 'sudo ufw status verbose' dengan user sudo lalu tempel di sini
